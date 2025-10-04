@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invoice System</title>
+</head>
+
+<body>
+    <h2>Invoice System</h2>
+
+    <form id="invoiceForm">
+        <input type="text" id="name" placeholder="Item Name" required><br><br>
+        <input type="number" id="quantity" placeholder="Quantity" required><br><br>
+        <input type="number" id="price" placeholder="Price per Unit" required><br><br>
+        <input type="number" id="discount" placeholder="Discount (%) - optional"><br><br>
+        <button type="submit">Add Item</button>
+        <button type="button" id="resetBtn">Clear All</button>
+    </form>
+
+    <hr>
+
+    <table border="1" id="invoiceTable">
+        <thead>
+            <tr>
+                <th>Item Name</th>
+                <th>Qty</th>
+                <th>Price</th>
+                <th>Discount (%)</th>
+                <th>Total</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+
+    <hr>
+
+    <p id="subtotal">Subtotal: 0</p>
+    <p id="discountTotal">Total Discount: 0</p>
+    <p id="tax">Tax (18% GST): 0</p>
+    <h3 id="grandTotal">Grand Total: 0</h3>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
